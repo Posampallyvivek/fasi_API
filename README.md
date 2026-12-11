@@ -152,3 +152,5 @@ Examples of ASGI Server:
 
 '''
 
+
+[{"id": 1, "title": "As You Like It", "author": "William Shakespeare", "year": 1623, "genre": "Comedy"}, {"id": 2, "title": "Ignited Minds", "author": "A. P. J. Abdul Kalam", "year": 2002, "genre": "Autobiography"}, {"id": 3, "title": "White Tiger", "author": "Aravind Adiga", "year": 2008, "genre": "Fiction"}, {"id": 4, "title": "My Experiments with Truth", "author": "Mahatma Gandhi", "year": 1927, "genre": "Autobiography"}, {"id": 5, "title": "Robinson Crusoe", "author": "Daniel Defoe", "year": 1719, "genre": "Adventure"}, {"id": 6, "title": "Malgudi Days", "author": "R. K. Narayan", "year": 1943, "genre": "Fiction"}]
